@@ -1,0 +1,272 @@
+{
+  "total_questions": 20,
+  "flat_rag_accuracy": 0.85,
+  "graph_rag_accuracy": 1.0,
+  "cost_analysis": {
+    "indexing": {
+      "extraction_seconds": 16.1114,
+      "graph_build_seconds": 0.2749,
+      "total_indexing_seconds": 16.3863,
+      "used_openai_for_extraction": true
+    },
+    "token_usage_openai": {
+      "prompt_tokens": 241,
+      "completion_tokens": 437,
+      "total_tokens": 678
+    },
+    "query_performance": {
+      "graph_rag_total_ms": 0.71,
+      "graph_rag_avg_ms": 0.04,
+      "flat_rag_total_ms": 4.23,
+      "flat_rag_avg_ms": 0.21
+    }
+  },
+  "results": [
+    {
+      "question": "OpenAI được thành lập khi nào?",
+      "ground_truth": [
+        "2015"
+      ],
+      "flat_rag_answer": "OpenAI được thành lập bởi Sam Altman và Elon Musk vào năm 2015.",
+      "graph_rag_answer": "OpenAI được thành lập vào năm 2015.",
+      "flat_correct": true,
+      "graph_correct": true,
+      "graph_rag_time_ms": 0.315,
+      "flat_rag_time_ms": 0.735
+    },
+    {
+      "question": "Ai là người sáng lập OpenAI?",
+      "ground_truth": [
+        "Sam Altman"
+      ],
+      "flat_rag_answer": "ChatGPT là một sản phẩm AI hội thoại.",
+      "graph_rag_answer": "Người sáng lập là: Sam Altman, Elon Musk.",
+      "flat_correct": false,
+      "graph_correct": true,
+      "graph_rag_time_ms": 0.062,
+      "flat_rag_time_ms": 0.448
+    },
+    {
+      "question": "Google thuộc công ty nào?",
+      "ground_truth": [
+        "Alphabet"
+      ],
+      "flat_rag_answer": "Google thuộc công ty Alphabet.",
+      "graph_rag_answer": "Dựa trên GraphRAG, tìm được các quan hệ:\nGoogle --[FOUNDED_BY]--> Larry Page\nGoogle --[FOUNDED_BY]--> Sergey Brin\nGoogle --[BELONGS_TO]--> Alphabet",
+      "flat_correct": true,
+      "graph_correct": true,
+      "graph_rag_time_ms": 0.048,
+      "flat_rag_time_ms": 0.304
+    },
+    {
+      "question": "Tesla được lãnh đạo bởi ai?",
+      "ground_truth": [
+        "Elon Musk"
+      ],
+      "flat_rag_answer": "Tesla được lãnh đạo bởi Elon Musk.",
+      "graph_rag_answer": "Tesla được lãnh đạo bởi Elon Musk.",
+      "flat_correct": true,
+      "graph_correct": true,
+      "graph_rag_time_ms": 0.018,
+      "flat_rag_time_ms": 0.17
+    },
+    {
+      "question": "Elon Musk là CEO của công ty nào?",
+      "ground_truth": [
+        "SpaceX"
+      ],
+      "flat_rag_answer": "Elon Musk cũng là CEO của SpaceX.",
+      "graph_rag_answer": "Dựa trên GraphRAG, tìm được các quan hệ:\nElon Musk --[IS_CEO_OF]--> SpaceX\nOpenAI --[FOUNDED_BY]--> Elon Musk\nTesla --[LED_BY]--> Elon Musk",
+      "flat_correct": true,
+      "graph_correct": true,
+      "graph_rag_time_ms": 0.019,
+      "flat_rag_time_ms": 0.163
+    },
+    {
+      "question": "Microsoft đầu tư vào công ty nào?",
+      "ground_truth": [
+        "OpenAI"
+      ],
+      "flat_rag_answer": "Microsoft đầu tư vào OpenAI.",
+      "graph_rag_answer": "Dựa trên GraphRAG, tìm được các quan hệ:\nMicrosoft --[INVESTS_IN]--> OpenAI\nOpenAI --[FOUNDED_BY]--> Sam Altman\nOpenAI --[FOUNDED_BY]--> Elon Musk\nOpenAI --[FOUNDED_IN]--> 2015\nOpenAI --[DEVELOPS]--> ChatGPT",
+      "flat_correct": true,
+      "graph_correct": true,
+      "graph_rag_time_ms": 0.019,
+      "flat_rag_time_ms": 0.172
+    },
+    {
+      "question": "OpenAI phát triển sản phẩm nào?",
+      "ground_truth": [
+        "ChatGPT"
+      ],
+      "flat_rag_answer": "OpenAI phát triển ChatGPT.",
+      "graph_rag_answer": "OpenAI phát triển sản phẩm ChatGPT.",
+      "flat_correct": true,
+      "graph_correct": true,
+      "graph_rag_time_ms": 0.018,
+      "flat_rag_time_ms": 0.166
+    },
+    {
+      "question": "ChatGPT là gì?",
+      "ground_truth": [
+        "AI hội thoại"
+      ],
+      "flat_rag_answer": "ChatGPT là một sản phẩm AI hội thoại.",
+      "graph_rag_answer": "Dựa trên GraphRAG, tìm được các quan hệ:\nChatGPT --[IS_A]--> sản phẩm AI hội thoại\nOpenAI --[DEVELOPS]--> ChatGPT",
+      "flat_correct": true,
+      "graph_correct": true,
+      "graph_rag_time_ms": 0.016,
+      "flat_rag_time_ms": 0.153
+    },
+    {
+      "question": "Neo4j là gì?",
+      "ground_truth": [
+        "Graph Database",
+        "cơ sở dữ liệu đồ thị"
+      ],
+      "flat_rag_answer": "Neo4j là cơ sở dữ liệu đồ thị.",
+      "graph_rag_answer": "Dựa trên GraphRAG, tìm được các quan hệ:\nNeo4j --[IS_A]--> cơ sở dữ liệu đồ thị",
+      "flat_correct": true,
+      "graph_correct": true,
+      "graph_rag_time_ms": 0.013,
+      "flat_rag_time_ms": 0.143
+    },
+    {
+      "question": "NetworkX là gì?",
+      "ground_truth": [
+        "Python Graph Library",
+        "thư viện Python"
+      ],
+      "flat_rag_answer": "NetworkX là thư viện Python dùng để xử lý đồ thị.",
+      "graph_rag_answer": "Dựa trên GraphRAG, tìm được các quan hệ:\nNetworkX --[IS_A]--> thư viện Python\nNetworkX --[USED_FOR]--> xử lý đồ thị\nGraphRAG --[BUILT_WITH]--> NetworkX",
+      "flat_correct": true,
+      "graph_correct": true,
+      "graph_rag_time_ms": 0.016,
+      "flat_rag_time_ms": 0.141
+    },
+    {
+      "question": "GraphRAG dùng gì để truy vấn nhiều bước?",
+      "ground_truth": [
+        "Knowledge Graph",
+        "đồ thị tri thức"
+      ],
+      "flat_rag_answer": "GraphRAG sử dụng đồ thị tri thức để truy vấn thông tin nhiều bước.",
+      "graph_rag_answer": "Dựa trên GraphRAG, tìm được các quan hệ:\nGraphRAG --[USES]--> đồ thị tri thức\nGraphRAG --[IS_USED_FOR]--> truy vấn thông tin nhiều bước\nGraphRAG --[BUILT_WITH]--> NetworkX\nNetworkX --[IS_A]--> thư viện Python\nNetworkX --[USED_FOR]--> xử lý đồ thị\nNodeRAG --[HELPS_BUILD]--> GraphRAG",
+      "flat_correct": true,
+      "graph_correct": true,
+      "graph_rag_time_ms": 0.02,
+      "flat_rag_time_ms": 0.145
+    },
+    {
+      "question": "Flat RAG sử dụng kỹ thuật gì?",
+      "ground_truth": [
+        "Vector Search",
+        "tìm kiếm vector"
+      ],
+      "flat_rag_answer": "Flat RAG sử dụng tìm kiếm vector trên văn bản.",
+      "graph_rag_answer": "Dựa trên GraphRAG, tìm được các quan hệ:\nFlat RAG --[USES]--> tìm kiếm vector trên văn bản",
+      "flat_correct": true,
+      "graph_correct": true,
+      "graph_rag_time_ms": 0.014,
+      "flat_rag_time_ms": 0.143
+    },
+    {
+      "question": "NodeRAG được xây dựng trên thư viện nào?",
+      "ground_truth": [
+        "NetworkX"
+      ],
+      "flat_rag_answer": "NodeRAG là framework mã nguồn mở giúp xây dựng GraphRAG bằng NetworkX.",
+      "graph_rag_answer": "Dựa trên GraphRAG, tìm được các quan hệ:\nNodeRAG --[IS_A]--> framework mã nguồn mở\nNodeRAG --[HELPS_BUILD]--> GraphRAG\nGraphRAG --[USES]--> đồ thị tri thức\nGraphRAG --[IS_USED_FOR]--> truy vấn thông tin nhiều bước\nGraphRAG --[BUILT_WITH]--> NetworkX",
+      "flat_correct": true,
+      "graph_correct": true,
+      "graph_rag_time_ms": 0.018,
+      "flat_rag_time_ms": 0.143
+    },
+    {
+      "question": "Ai là người sáng lập Google?",
+      "ground_truth": [
+        "Larry Page"
+      ],
+      "flat_rag_answer": "ChatGPT là một sản phẩm AI hội thoại.",
+      "graph_rag_answer": "Người sáng lập là: Larry Page, Sergey Brin.",
+      "flat_correct": false,
+      "graph_correct": true,
+      "graph_rag_time_ms": 0.015,
+      "flat_rag_time_ms": 0.142
+    },
+    {
+      "question": "NodeRAG hỗ trợ hệ thống nào?",
+      "ground_truth": [
+        "GraphRAG"
+      ],
+      "flat_rag_answer": "NodeRAG là framework mã nguồn mở giúp xây dựng GraphRAG bằng NetworkX.",
+      "graph_rag_answer": "Dựa trên GraphRAG, tìm được các quan hệ:\nNodeRAG --[IS_A]--> framework mã nguồn mở\nNodeRAG --[HELPS_BUILD]--> GraphRAG\nGraphRAG --[USES]--> đồ thị tri thức\nGraphRAG --[IS_USED_FOR]--> truy vấn thông tin nhiều bước\nGraphRAG --[BUILT_WITH]--> NetworkX",
+      "flat_correct": true,
+      "graph_correct": true,
+      "graph_rag_time_ms": 0.017,
+      "flat_rag_time_ms": 0.347
+    },
+    {
+      "question": "Sergey Brin đồng sáng lập công ty nào?",
+      "ground_truth": [
+        "Google"
+      ],
+      "flat_rag_answer": "Google được thành lập bởi Larry Page và Sergey Brin.",
+      "graph_rag_answer": "Dựa trên GraphRAG, tìm được các quan hệ:\nGoogle --[FOUNDED_BY]--> Sergey Brin",
+      "flat_correct": true,
+      "graph_correct": true,
+      "graph_rag_time_ms": 0.015,
+      "flat_rag_time_ms": 0.157
+    },
+    {
+      "question": "Công ty nào đầu tư vào OpenAI?",
+      "ground_truth": [
+        "Microsoft"
+      ],
+      "flat_rag_answer": "Microsoft đầu tư vào OpenAI.",
+      "graph_rag_answer": "Dựa trên GraphRAG, tìm được các quan hệ:\nOpenAI --[FOUNDED_BY]--> Sam Altman\nOpenAI --[FOUNDED_BY]--> Elon Musk\nOpenAI --[FOUNDED_IN]--> 2015\nOpenAI --[DEVELOPS]--> ChatGPT\nElon Musk --[IS_CEO_OF]--> SpaceX\nChatGPT --[IS_A]--> sản phẩm AI hội thoại\nMicrosoft --[INVESTS_IN]--> OpenAI",
+      "flat_correct": true,
+      "graph_correct": true,
+      "graph_rag_time_ms": 0.02,
+      "flat_rag_time_ms": 0.143
+    },
+    {
+      "question": "Elon Musk đồng sáng lập công ty nào?",
+      "ground_truth": [
+        "OpenAI"
+      ],
+      "flat_rag_answer": "Google thuộc công ty Alphabet.",
+      "graph_rag_answer": "Dựa trên GraphRAG, tìm được các quan hệ:\nElon Musk --[IS_CEO_OF]--> SpaceX\nOpenAI --[FOUNDED_BY]--> Elon Musk\nTesla --[LED_BY]--> Elon Musk",
+      "flat_correct": false,
+      "graph_correct": true,
+      "graph_rag_time_ms": 0.014,
+      "flat_rag_time_ms": 0.14
+    },
+    {
+      "question": "GraphRAG hỗ trợ loại truy vấn nào?",
+      "ground_truth": [
+        "Multi-hop Querying",
+        "truy vấn thông tin nhiều bước",
+        "nhiều bước"
+      ],
+      "flat_rag_answer": "GraphRAG sử dụng đồ thị tri thức để truy vấn thông tin nhiều bước.",
+      "graph_rag_answer": "Dựa trên GraphRAG, tìm được các quan hệ:\nGraphRAG --[USES]--> đồ thị tri thức\nGraphRAG --[IS_USED_FOR]--> truy vấn thông tin nhiều bước\nGraphRAG --[BUILT_WITH]--> NetworkX\nNetworkX --[IS_A]--> thư viện Python\nNetworkX --[USED_FOR]--> xử lý đồ thị\nNodeRAG --[HELPS_BUILD]--> GraphRAG",
+      "flat_correct": true,
+      "graph_correct": true,
+      "graph_rag_time_ms": 0.019,
+      "flat_rag_time_ms": 0.14
+    },
+    {
+      "question": "Sản phẩm ChatGPT do công ty nào phát triển?",
+      "ground_truth": [
+        "OpenAI"
+      ],
+      "flat_rag_answer": "OpenAI phát triển ChatGPT.",
+      "graph_rag_answer": "OpenAI phát triển sản phẩm ChatGPT.",
+      "flat_correct": true,
+      "graph_correct": true,
+      "graph_rag_time_ms": 0.013,
+      "flat_rag_time_ms": 0.137
+    }
+  ]
+}

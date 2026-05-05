@@ -1,0 +1,13 @@
+OpenAI được thành lập bởi Sam Altman và Elon Musk vào năm 2015.
+OpenAI phát triển ChatGPT.
+ChatGPT là một sản phẩm AI hội thoại.
+Google được thành lập bởi Larry Page và Sergey Brin.
+Google thuộc công ty Alphabet.
+Tesla được lãnh đạo bởi Elon Musk.
+Elon Musk cũng là CEO của SpaceX.
+Microsoft đầu tư vào OpenAI.
+Neo4j là cơ sở dữ liệu đồ thị.
+NetworkX là thư viện Python dùng để xử lý đồ thị.
+GraphRAG sử dụng đồ thị tri thức để truy vấn thông tin nhiều bước.
+Flat RAG sử dụng tìm kiếm vector trên văn bản.
+NodeRAG là framework mã nguồn mở giúp xây dựng GraphRAG bằng NetworkX.

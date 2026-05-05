@@ -1,0 +1,7 @@
+networkx
+matplotlib
+pandas
+python-dotenv
+openai
+faiss-cpu
+scikit-learn

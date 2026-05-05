@@ -1,0 +1,102 @@
+[
+  [
+    "OpenAI",
+    "FOUNDED_BY",
+    "Sam Altman"
+  ],
+  [
+    "OpenAI",
+    "FOUNDED_BY",
+    "Elon Musk"
+  ],
+  [
+    "OpenAI",
+    "FOUNDED_IN",
+    "2015"
+  ],
+  [
+    "OpenAI",
+    "DEVELOPS",
+    "ChatGPT"
+  ],
+  [
+    "ChatGPT",
+    "IS_A",
+    "sản phẩm AI hội thoại"
+  ],
+  [
+    "Google",
+    "FOUNDED_BY",
+    "Larry Page"
+  ],
+  [
+    "Google",
+    "FOUNDED_BY",
+    "Sergey Brin"
+  ],
+  [
+    "Google",
+    "BELONGS_TO",
+    "Alphabet"
+  ],
+  [
+    "Tesla",
+    "LED_BY",
+    "Elon Musk"
+  ],
+  [
+    "Elon Musk",
+    "IS_CEO_OF",
+    "SpaceX"
+  ],
+  [
+    "Microsoft",
+    "INVESTS_IN",
+    "OpenAI"
+  ],
+  [
+    "Neo4j",
+    "IS_A",
+    "cơ sở dữ liệu đồ thị"
+  ],
+  [
+    "NetworkX",
+    "IS_A",
+    "thư viện Python"
+  ],
+  [
+    "NetworkX",
+    "USED_FOR",
+    "xử lý đồ thị"
+  ],
+  [
+    "GraphRAG",
+    "USES",
+    "đồ thị tri thức"
+  ],
+  [
+    "GraphRAG",
+    "IS_USED_FOR",
+    "truy vấn thông tin nhiều bước"
+  ],
+  [
+    "Flat RAG",
+    "USES",
+    "tìm kiếm vector trên văn bản"
+  ],
+  [
+    "NodeRAG",
+    "IS_A",
+    "framework mã nguồn mở"
+  ],
+  [
+    "NodeRAG",
+    "HELPS_BUILD",
+    "GraphRAG"
+  ],
+  [
+    "GraphRAG",
+    "BUILT_WITH",
+    "NetworkX"
+  ]
+]
